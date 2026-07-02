@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的网站</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:微软雅黑}
+        header{background:#2563eb;color:white;padding:30px;text-align:center}
+        nav{background:#1d4ed8;padding:15px;text-align:center}
+        nav a{color:white;text-decoration:none;margin:0 15px;font-size:18px}
+        nav a:hover{text-decoration:underline}
+        .container{max-width:1200px;margin:40px auto;padding:0 20px}
+        .box{background:#f3f4f6;padding:25px;margin:20px 0;border-radius:8px}
+        footer{background:#1f2937;color:#ccc;text-align:center;padding:20px;margin-top:50px}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>欢迎来到我的专属网站</h1>
+        <p>简单美观的静态演示站点</p>
+    </header>
+    <nav>
+        <a href="#home">首页</a>
+        <a href="#about">关于我</a>
+        <a href="#service">服务</a>
+        <a href="#contact">联系我们</a>
+    </nav>
+    <div class="container">
+        <div id="home" class="box">
+            <h2>首页内容</h2>
+            <p>这是基础网站模板，可自由修改文字、图片、配色。</p>
+        </div>
+        <div id="about" class="box">
+            <h2>关于我们</h2>
+            <p>专注网站搭建、页面设计，零基础也能快速上手。</p>
+        </div>
+        <div id="service" class="box">
+            <h2>网站服务</h2>
+            <p>个人主页、企业官网、作品展示、活动落地页制作</p>
+        </div>
+        <div id="contact" class="box">
+            <h2>联系方式</h2>
+            <p>邮箱：demo@shturl. | 微信：xxxxxx</p>
+        </div>
+    </div>
+    <footer>
+        © 2026 我的网站 版权所有
+    </footer>
+</body>
+</html>
